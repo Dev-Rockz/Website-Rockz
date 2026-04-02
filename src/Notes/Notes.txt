@@ -1,0 +1,2 @@
+Installing tailwind = npm install -D tailwindcss postcss autoprefixer
+Then ok na 
