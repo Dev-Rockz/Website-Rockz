@@ -1,2 +1,5 @@
-Installing tailwind = npm install -D tailwindcss postcss autoprefixer
-Then ok na 
+- Add folders and js files ( components, assets and reusable_components) folders
+
+
+- Installing tailwind = npm install -D tailwindcss postcss autoprefixer
+    Then ok na 
